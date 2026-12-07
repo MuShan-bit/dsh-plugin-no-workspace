@@ -36,7 +36,7 @@
 ### 桌面端（推荐）
 
 1. 打开侧栏 **插件（Plugins）**；
-2. 点 **添加插件（Add plugin）**，输入 `github:MuShan-bit/dsh-plugin-no-workspace`，安装并启用；
+2. 点 **添加插件（Add plugin）**，输入 `github:MuShan-bit/dsh-plugin-no-workspace`（固定版本可写 `...#v1.0.0`），安装并启用；
 3. 安装完成后刷新一次页面（前端半在页面启动时载入）。
 
 也可以在 **添加插件** 中输入本仓库在本机的绝对路径来安装开发版。
@@ -46,6 +46,8 @@
 ```bash
 dsh plugin --profile <profile> add github:MuShan-bit/dsh-plugin-no-workspace
 ```
+
+固定版本：`github:MuShan-bit/dsh-plugin-no-workspace#v1.0.0`。
 
 > 桌面端使用的 `desktop` profile 由 Electron 应用独占管理，请使用上面的插件页安装。
 
@@ -114,7 +116,7 @@ Host 测试需要 `@deepseek-ai/schemastery`：优先使用 `npm install` 安装
 - All such sessions are grouped under one sidebar section titled "无工作区" (configurable).
 - Explicit Workspace choices (a Workspace row's `+`, the hero picker, or a `cwd` from the SDK/CLI) keep their shipped behavior; existing sessions and directories are untouched.
 
-Install from **Plugins → Add plugin** with `github:MuShan-bit/dsh-plugin-no-workspace`, or for a CLI profile:
+Install from **Plugins → Add plugin** with `github:MuShan-bit/dsh-plugin-no-workspace` (`#v1.0.0` pins the release), or for a CLI profile:
 
 ```bash
 dsh plugin --profile <profile> add github:MuShan-bit/dsh-plugin-no-workspace

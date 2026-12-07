@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "No-workspace sessions",
+    "description": "New sessions default to no Workspace: the sidebar \"+\", Cmd/Ctrl+N, and the blank-session hero no longer ask for one. The plugin creates `<base>/<yyyy-mm-dd>/<001>` as the new session's working directory and groups the sessions under a single \"No workspace\" sidebar section. The base directory defaults to `~/Documents/dsh-default-workspace`; both the base directory and the group title are edited on this plugin row's configuration page under Plugins. Explicit Workspace choices (a Workspace row's \"+\" or the hero picker) keep their shipped behavior, and existing sessions and directories are untouched."
+  }
+}

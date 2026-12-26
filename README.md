@@ -36,10 +36,10 @@
 ### 桌面端（推荐）
 
 1. 打开侧栏 **插件（Plugins）**；
-2. 点 **添加插件（Add plugin）**，输入 `github:MuShan-bit/dsh-plugin-no-workspace`（固定版本可写 `...#v1.0.0`），安装并启用；
+2. 点 **添加插件（Add plugin）**，输入 `github:MuShan-bit/dsh-plugin-no-workspace`（固定版本可写 `...#v1.0.1`），安装并启用；
 3. 安装完成后刷新一次页面（前端半在页面启动时载入）。
 
-也可以在 **添加插件** 中输入本仓库在本机的绝对路径来安装开发版。
+也可以在 **添加插件** 中输入本仓库在本机的绝对路径来安装开发版。本地路径使用 `link:` 安装，不会替链接目录安装依赖；添加前请先在仓库根目录执行 `npm install`，否则插件会因找不到 `@deepseek-ai/schemastery` 而无法激活。
 
 ### CLI profile
 
@@ -47,7 +47,7 @@
 dsh plugin --profile <profile> add github:MuShan-bit/dsh-plugin-no-workspace
 ```
 
-固定版本：`github:MuShan-bit/dsh-plugin-no-workspace#v1.0.0`。
+固定版本：`github:MuShan-bit/dsh-plugin-no-workspace#v1.0.1`。
 
 > 桌面端使用的 `desktop` profile 由 Electron 应用独占管理，请使用上面的插件页安装。
 
@@ -116,7 +116,7 @@ Host 测试需要 `@deepseek-ai/schemastery`：优先使用 `npm install` 安装
 - All such sessions are grouped under one sidebar section titled "无工作区" (configurable).
 - Explicit Workspace choices (a Workspace row's `+`, the hero picker, or a `cwd` from the SDK/CLI) keep their shipped behavior; existing sessions and directories are untouched.
 
-Install from **Plugins → Add plugin** with `github:MuShan-bit/dsh-plugin-no-workspace` (`#v1.0.0` pins the release), or for a CLI profile:
+Install from **Plugins → Add plugin** with `github:MuShan-bit/dsh-plugin-no-workspace` (`#v1.0.1` pins the release), or for a CLI profile:
 
 ```bash
 dsh plugin --profile <profile> add github:MuShan-bit/dsh-plugin-no-workspace
@@ -124,6 +124,6 @@ dsh plugin --profile <profile> add github:MuShan-bit/dsh-plugin-no-workspace
 
 Settings live on the plugin's `no-workspace` row: the base directory (default `~/Documents/dsh-default-workspace`) and the group title (default `无工作区`). Both are live `volatile` fields.
 
-Requires DSH ≥ 0.2.2-rc.5. The Host half takes over `ctx.sessionController.create`; the Client half takes over the unscoped `ctx.uiWorkspace.startSession`. Re-verify after a DSH major upgrade. Run tests with `npm install && npm test`.
+Requires DSH ≥ 0.2.2-rc.5. The Host half takes over `ctx.sessionController.create`; the Client half takes over the unscoped `ctx.uiWorkspace.startSession`. Re-verify after a DSH major upgrade. Run tests with `npm install && npm test`. For a local checkout, run `npm install` in the repository before adding its absolute path as a plugin: a `link:` install does not install the linked package's npm dependencies, so the Host half otherwise fails to import `@deepseek-ai/schemastery`.
 
 Licensed under [MIT](LICENSE).

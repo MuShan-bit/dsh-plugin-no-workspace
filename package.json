@@ -1,6 +1,6 @@
 {
   "name": "dsh-plugin-no-workspace",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "type": "module",
   "description": "DeepSeek Harness plugin: new sessions default to no workspace and each runs in its own dated, auto-numbered scratch directory.",

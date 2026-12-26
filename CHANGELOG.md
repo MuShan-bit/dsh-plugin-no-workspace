@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.0.1 — 2026-12-26
+
+Documentation and packaging maintenance.
+
+### Changed
+
+- Documented how to pin a release in the GitHub install spec.
+- Clarified that installing a local checkout by its absolute path uses a `link:` install and does not install the linked package's npm dependencies; run `npm install` in the repository first.
+- Added `package-lock.json` for reproducible dependency installs.
+- Updated the pinned install examples to `#v1.0.1`.
+
 ## 1.0.0 — 2026-12-07
 
 First public release.
